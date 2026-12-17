@@ -17,7 +17,7 @@ NexFert é a logtech do agronegócio: cotação aberta entre transportadoras, ra
 - /cadastro/ : como criar conta (o cadastro é feito no aplicativo)
 - /contato/ : fale com a equipe
 - /suporte/ : canal de suporte exigido pelas lojas de aplicativo
-- /termos/ e /privacidade/ : documentos legais, minutas em revisão jurídica
+- /termos/ e /privacidade/ : documentos legais
 - /excluir-conta/ : pedido de exclusão de conta, exigência da Google Play
 
 ## Status
