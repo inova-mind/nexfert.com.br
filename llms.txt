@@ -12,7 +12,7 @@ NexFert é a logtech do agronegócio: cotação aberta entre transportadoras, ra
 
 ## Páginas
 - / : o que é a plataforma, como funciona e a prova de entrega por QR
-- /frete/ : corredores atendidos, um por rota origem-destino
+- /frete/ : exemplos de corredores do agro, um por par origem-destino
 - /cotacao/ : pedido de cotação sem cadastro
 - /cadastro/ : como criar conta (o cadastro é feito no aplicativo)
 - /contato/ : fale com a equipe
