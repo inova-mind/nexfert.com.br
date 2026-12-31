@@ -50,7 +50,7 @@
   <div class="faixa">
 
     <h1>Política de Privacidade</h1>
-    <p class="doc-meta">Versão 0.1 · última atualização: 28 de dezembro de 2026 · Lei nº 13.709/2018 (LGPD)</p>
+    <p class="doc-meta">Versão 1.0 · última atualização: 30 de dezembro de 2026 · Lei nº 13.709/2018 (LGPD)</p>
 
     <nav class="doc-sumario" aria-label="Sumário">
       <h2>Sumário</h2>
@@ -90,7 +90,7 @@
     <section id="site">
       <h2>2. Este site não usa cookies</h2>
       <p>
-        O site <code>nexfert.com.br</code> é <b>estático</b>: não usa cookies, não roda ferramenta de
+        O site <code>nexfert.com.br</code> não usa cookies, não roda ferramenta de
         analytics, não tem pixel de rede social e não carrega nada de servidores de terceiros, nem
         fontes, que são servidas por nós mesmos. Navegar aqui <b>não gera perfil</b> sobre você.
       </p>
@@ -212,16 +212,14 @@
       <p>
         <b>Sobre a telemetria de erro:</b> antes de sair do aparelho, o conteúdo do relatório passa por
         um <b>filtro que remove dados pessoais</b>: token de sessão, CPF, e-mail, telefone e
-        coordenadas são substituídos por marcadores. O servidor <b>repete essa limpeza</b> ao receber,
-        porque não confia no aplicativo. Não usamos telemetria para perfilar ninguém.
+        coordenadas são substituídos por marcadores. O servidor <b>repete essa limpeza</b> ao receber. Não usamos telemetria para perfilar ninguém.
       </p>
       <p>
         <b>Sobre as avaliações:</b> ao fim da viagem, as partes se avaliam de 1 a 5 estrelas, com
         comentário opcional. As <b>estrelas são públicas</b>. O <b>comentário de 1 a 3 estrelas é
         privado</b>, chega apenas a quem foi avaliado; o de 4 a 5 pode aparecer publicamente. O
         comentário é exibido <b>sem mostrar quem escreveu</b>, mas o sistema <b>registra a autoria
-        internamente</b>, para auditoria e para coibir abuso. Ou seja: é anônimo para quem lê, não
-        para o nosso registro.
+        internamente</b>, para auditoria e para coibir abuso.
       </p>
       <p>
         <b>Não vendemos dados pessoais.</b> Não fazemos publicidade comportamental. Não há decisão
@@ -248,8 +246,7 @@
           qualquer tempo nas configurações do celular, o que impedirá o rastreamento e, com ele,
           parte do fluxo de trabalho.</li>
         <li>O <b>embarcador acompanha a carga sem receber a identidade do motorista</b>: essa
-          associação fica restrita à transportadora responsável. Foi uma decisão de projeto, não um
-          detalhe.</li>
+          associação fica restrita à transportadora responsável.</li>
         <li>Quando o motorista registra que <b>chegou</b> ao local de carga ou descarga, a posição
           daquele momento também é guardada. Ela existe por um motivo específico: a espera acima do
           tempo livre gera a <b>diária</b>, um valor que a transportadora deve ao motorista, e a
@@ -267,17 +264,16 @@
       <h2>5. Documentos do motorista</h2>
       <p>
         Para operar, o motorista informa a <b>CNH</b> (número de registro, categoria e validade) e o
-        <b>documento do veículo</b> (RENAVAM). Isso existe porque dirigir com habilitação vencida é
-        infração de trânsito, e a plataforma não pode ser o lugar onde isso passa despercebido.
+        <b>documento do veículo</b> (RENAVAM), para que o transporte seja feito por
+        condutor habilitado e em veículo identificado.
       </p>
       <ul>
         <li>O <b>número da CNH nunca é exibido inteiro</b>: as telas e as respostas do sistema
           mostram apenas os últimos dígitos, do mesmo jeito que fazemos com o CPF.</li>
         <li>A <b>validade é conferida contra o relógio do nosso servidor</b>, não contra a data do
           celular. Uma CNH vencida é recusada no cadastro.</li>
-        <li>A conferência é da <b>data</b>. Enquanto o anexo do documento digital não existir no
-          aplicativo, nós <b>não guardamos imagem ou PDF da CNH</b>, e esta política será atualizada
-          antes de isso mudar.</li>
+        <li>Da CNH guardamos o número, a categoria e a validade, e <b>não a imagem do
+          documento</b>.</li>
       </ul>
     </section>
 
@@ -285,8 +281,8 @@
       <h2>6. Dados de quem RECEBE a carga (terceiro)</h2>
       <p>
         Na confirmação de entrega, pode ser registrado quem recebeu a mercadoria: <b>nome, documento,
-        foto e assinatura</b>. Essa pessoa <b>não é usuária</b> da plataforma, e nós levamos isso a
-        sério:
+        foto e assinatura</b>. Essa pessoa <b>não é usuária</b> da plataforma, e os dados dela têm
+        proteção própria:
       </p>
       <ul>
         <li>o registro é <b>o mínimo necessário</b> para comprovar a entrega, e a confirmação por
@@ -299,8 +295,7 @@
           <b>entrega a ele o aviso pronto</b>, exibido na tela antes do campo do documento, para que
           a informação seja sempre a mesma: <i>&ldquo;Preciso do seu CPF para registrar quem recebeu
           a carga. Ele fica guardado como comprovante da entrega, aparece mascarado para o embarcador
-          e não é usado para mais nada.&rdquo;</i> Quem recebe a carga não tem conta conosco e não vai
-          ler esta página; o instante da entrega é a única oportunidade real de informá-lo;</li>
+          e não é usado para mais nada.&rdquo;</i> É no momento da entrega que quem recebe é informado;</li>
         <li>o documento <b>nunca é exibido por inteiro</b>. Em qualquer tela ou consulta ele sai
           mascarado (por exemplo <code>***.456.789-**</code>), inclusive para a própria transportadora
           que o coletou. O número completo existe só cifrado, e serve para conferir a entrega se ela
@@ -314,9 +309,14 @@
     <section id="compartilha">
       <h2>7. Com quem compartilhamos</h2>
       <ul>
-        <li><b>Com as partes do frete</b>, e apenas com elas. O embarcador vê o frete; a transportadora
+        <li><b>Com as partes do frete.</b> O embarcador vê o frete; a transportadora
           vê a sua operação; o motorista vê a viagem dele. A visão de cada um é <b>reduzida ao que
           precisa</b>: o embarcador <b>não recebe o nome do motorista</b> em momento algum.</li>
+        <li><b>Com transportadoras, para receber ofertas de frete.</b> O motorista autônomo que se
+          declara disponível aparece na busca das transportadoras com nome, região de atuação,
+          veículo (tipo, eixos e placa), categoria da CNH e avaliação. A escolha é dele: a
+          disponibilidade pode ser desligada a qualquer momento. Telefone, CPF e número da CNH não
+          são exibidos. Base legal: <b>execução de contrato</b> (art. 7º, V).</li>
         <li><b>O veículo que executa o frete.</b> Depois que um frete é aceito, o embarcador e a
           transportadora passam a ver a <b>placa</b> e o <b>tipo do veículo</b> usado naquele
           transporte. A finalidade é identificar o veículo que presta o serviço contratado, e a base
@@ -353,8 +353,8 @@
         <li><b>Relatórios de erro</b> passam por remoção de dados pessoais antes de sair do aparelho.</li>
       </ul>
       <p>
-        Nenhum sistema é inviolável. Se identificarmos incidente de segurança relevante, comunicaremos
-        os titulares afetados e a ANPD, na forma da lei. Achou uma falha? Fale conosco:
+        Em caso de incidente de segurança que possa acarretar risco ou dano relevante, comunicaremos
+        os titulares afetados e a ANPD, na forma da lei. Para relatar uma vulnerabilidade,
         <a href="/contato/?assunto=seguranca&amp;origem=privacidade/incidente">use o formulário</a> ou escreva para <b>security@inovamind.dev</b>.
       </p>
     </section>
@@ -368,8 +368,9 @@
         <tbody>
           <tr>
             <td>Conta e cadastro</td>
-            <td>Enquanto a conta existir</td>
-            <td>Manter o serviço</td>
+            <td>Enquanto a conta existir. Depois, o que identifica as partes de um frete segue o prazo
+              da linha abaixo</td>
+            <td>Manter o serviço; obrigação legal e defesa de direitos (art. 7º, II e VI)</td>
           </tr>
           <tr>
             <td>Fretes, propostas e prova de entrega</td>
@@ -456,8 +457,7 @@
     <section id="mudancas">
       <h2>13. Mudanças nesta política</h2>
       <p>
-        A plataforma está em operação inicial e esta política <b>vai mudar</b>. A data de atualização
-        fica no topo; mudanças relevantes serão comunicadas antes de valer.
+        Esta política pode ser atualizada, e a data da versão vigente fica no topo. Mudanças relevantes serão comunicadas antes de valer.
       </p>
     </section>
 
@@ -468,7 +468,7 @@
         <a href="/contato/?assunto=privacidade&amp;origem=privacidade/dpo">fale pelo formulário</a> ou escreva para <b>dpo@inovamind.dev</b>.
       </p>
       <p>
-        Para assuntos de segurança da informação, escreva para
+        Para assuntos de segurança da informação,
         <a href="/contato/?assunto=seguranca&amp;origem=privacidade/seguranca">use o formulário</a> ou escreva para <b>security@inovamind.dev</b>.
       </p>
     </section>
