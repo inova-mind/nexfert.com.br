@@ -25,12 +25,13 @@
 
 </head>
 <body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
 <header class="topo">
   <div class="faixa">
     <a class="marca" href="/" aria-label="NexFert, início">
-      <img class="marca-icone" src="/icon-192.png" alt="" width="192" height="192">
-      <img class="marca-nome" src="/marca/wordmark-nexfert.png" alt="NexFert" width="481" height="68">
+      <img class="marca-icone" src="/marca/icone-96.webp" alt="" width="96" height="96">
+      <img class="marca-nome" src="/marca/wordmark-nexfert.webp" alt="NexFert" width="481" height="68">
     </a>
     <nav class="nav" aria-label="Seções">
       <a href="/#como">Como funciona</a>
@@ -42,15 +43,25 @@
       <a class="link" href="https://painel.nexfert.com.br" rel="noopener">Entrar no painel</a>
       <a class="link" href="/cadastro/">Criar conta</a>
       <a class="btn btn-p" href="/contato/?origem=excluir-conta/topo">Falar com a equipe</a>
+      <details class="menu">
+        <summary>Menu</summary>
+        <nav aria-label="Menu">
+          <a href="/frete/">Fretes</a>
+          <a href="/cotacao/">Pedir cotação</a>
+          <a href="/cadastro/">Criar conta</a>
+          <a href="https://painel.nexfert.com.br" rel="noopener">Entrar no painel</a>
+          <a href="/suporte/">Suporte</a>
+        </nav>
+      </details>
     </div>
   </div>
 </header>
 
-<main class="doc">
+<main id="conteudo" class="doc">
   <div class="faixa">
 
     <h1>Excluir sua conta e seus dados</h1>
-    <p class="doc-meta">Aplicativo <b>NexFert</b> (<code>dev.inovamind.nexfert</code>) · última atualização: 30 de dezembro de 2026</p>
+    <p class="doc-meta">Aplicativo <b>NexFert</b> (<code>dev.inovamind.nexfert</code>) · última atualização: 31 de dezembro de 2026</p>
 
     <p>
       Você pode pedir a exclusão da sua conta NexFert e dos dados pessoais associados a ela a
@@ -70,12 +81,15 @@
     <section id="como">
       <h2>1. Como pedir</h2>
       <p>
-        Escreva para <a href="/contato/?assunto=privacidade&amp;origem=excluir-conta">contato@nexfert.com.br</a>
+        <b>Encerrar a conta:</b> no aplicativo, abra o menu da conta e toque em <b>Excluir minha
+        conta</b>. O acesso é revogado na hora, em todos os aparelhos.
+      </p>
+      <p>
+        <b>Apagar os dados:</b> depois de encerrar, ou se você não consegue entrar, escreva para <a href="/contato/?assunto=privacidade&amp;origem=excluir-conta">contato@nexfert.com.br</a>
         com o assunto <b>Exclusão de conta e dados</b>, informando o e-mail de login da conta.
       </p>
       <p>
-        Use este mesmo caminho para pedir a eliminação de dados pessoais <b>sem</b> encerrar a conta,
-        ou quando você já não consegue entrar no aplicativo.
+        Use este mesmo caminho para pedir a eliminação de dados pessoais <b>sem</b> encerrar a conta.
       </p>
       <p>
         Para a sua segurança, confirmamos a sua identidade antes de executar o pedido.
@@ -85,8 +99,8 @@
     <section id="apagado">
       <h2>2. O que é apagado</h2>
       <p>
-        Encerrada a conta, o acesso é revogado e são apagados os dados abaixo, ressalvados os que a
-        lei manda guardar quando houve operação de frete ou carga (seção 3):
+        Encerrada a conta e confirmado o seu pedido, são apagados os dados abaixo, ressalvados os
+        que ficam quando houve operação de frete ou carga (seção 3):
       </p>
       <ul>
         <li>a conta e os dados de cadastro que identificam você: <b>nome</b>, <b>documento</b>
@@ -94,16 +108,15 @@
         <li>o número da <b>CNH</b>, a <b>placa</b> e o <b>RENAVAM</b> do veículo e os documentos
             anexados ao cadastro;</li>
         <li>a <b>senha</b> deixa de valer no ato: as sessões caem e o acesso é revogado;</li>
-        <li>o vínculo dos aparelhos com a conta, e as sessões ativas;</li>
+        <li>as sessões ativas e o acesso dos aparelhos à conta;</li>
         <li>os pontos de localização, quando já não forem necessários à comprovação de um frete;</li>
-        <li>os dados pessoais de quem recebeu a carga (documento, foto e assinatura), respeitado o
-            prazo legal de guarda da prova de entrega.</li>
+        <li>o documento de quem recebeu a carga, a pedido dessa pessoa.</li>
       </ul>
       <p>
         Registros de frete são <b>marcados como excluídos</b> em vez de removidos fisicamente, para
-        preservar a trilha de auditoria de uma operação que envolveu outras partes. O conteúdo
-        pessoal desses registros é destruído por criptografia: a chave que o decifra é eliminada, o
-        que o torna irrecuperável na prática, inclusive para nós.
+        preservar a trilha de auditoria de uma operação que envolveu outras partes. Os dados pessoais
+        guardados <b>cifrados</b> são destruídos pela eliminação da chave que os decifra, o que os
+        torna irrecuperáveis na prática, inclusive para nós.
       </p>
     </section>
 
@@ -117,12 +130,14 @@
         <li><b>Dados de cadastro vinculados a operações de frete ou carga</b>: identificam as partes
             do transporte e acompanham o prazo de guarda dos documentos abaixo.</li>
         <li><b>Documentos fiscais do transporte</b> (CT-e, notas, comprovantes) e a
-            <b>prova de entrega</b>: pelo prazo legal de guarda dos documentos do transporte e de
+            <b>prova de entrega</b>, com a foto e a assinatura de quem recebeu: pelo prazo legal de guarda dos documentos do transporte e de
             eventual disputa. Obrigação legal e defesa de direitos, art. 7º, II e VI da LGPD.</li>
         <li><b>A placa do veículo</b> de quem já fez um frete: ela identifica aquele transporte.</li>
-        <li><b>Telemetria de erro</b>: já é armazenada sem dados pessoais. O aplicativo remove
+        <li><b>Identificadores do aparelho</b> e o resultado das verificações de segurança: servem para
+            prevenir fraude e o retorno de aparelho bloqueado. Legítimo interesse, art. 7º, IX.</li>
+        <li><b>Telemetria de erro</b>: fica ligada ao aparelho, sem nome, documento ou contato. O aplicativo remove
             documento, e-mail, telefone, coordenadas e credenciais antes de enviar, e o servidor
-            repete essa limpeza ao receber. O que resta não identifica ninguém.</li>
+            repete essa limpeza ao receber.</li>
         <li><b>O e-mail de login</b>, na conta já encerrada. Ele deixa de dar acesso a qualquer
             coisa, e continua guardado por dois motivos: é o que impede que a mesma conta seja
             recriada e herde o histórico de quem a usou antes, e é por ele que conseguimos
@@ -151,8 +166,8 @@
 
       <div class="rod-marca">
         <a class="marca" href="/" aria-label="NexFert, início">
-          <img class="marca-icone" src="/icon-192.png" alt="" width="192" height="192">
-          <img class="marca-nome" src="/marca/wordmark-nexfert.png" alt="NexFert" width="481" height="68">
+          <img loading="lazy" class="marca-icone" src="/marca/icone-96.webp" alt="" width="96" height="96">
+          <img loading="lazy" class="marca-nome" src="/marca/wordmark-nexfert.webp" alt="NexFert" width="481" height="68">
         </a>
         <p class="rod-slogan">Inteligência logística para o agro.</p>
         <ul class="rod-pilares">
@@ -169,7 +184,9 @@
         <ul>
           <li><a href="/#como">Como funciona</a></li>
           <li><a href="/#prova">Prova de entrega por QR</a></li>
-          <li><a href="/#capacidades">Rastreamento ao vivo</a></li>
+          <li><a href="/#rastreamento">Rastreamento ao vivo</a></li>
+          <li><a href="/frete/">Fretes por corredor</a></li>
+          <li><a href="/cotacao/">Pedir cotação</a></li>
         </ul>
       </nav>
 
@@ -210,10 +227,10 @@
         <h2>Baixe o aplicativo</h2>
         <div class="lojas">
           <a class="loja" href="https://play.google.com/store/apps/details?id=dev.inovamind.nexfert" rel="noopener">
-            <img class="loja-google" src="/marca/lojas/google-play-pt-br.png" alt="Disponível no Google Play" width="646" height="250">
+            <img loading="lazy" class="loja-google" src="/marca/lojas/google-play-pt-br.png" alt="Disponível no Google Play" width="646" height="250">
           </a>
           <a class="loja" href="https://apps.apple.com/br/app/nexfert/id6789763698" rel="noopener">
-            <img class="loja-apple" src="/marca/lojas/app-store-pt-br.svg" alt="Baixe na App Store" width="120" height="40">
+            <img loading="lazy" class="loja-apple" src="/marca/lojas/app-store-pt-br.svg" alt="Baixe na App Store" width="120" height="40">
           </a>
           <a class="loja loja-linkedin" href="https://www.linkedin.com/company/NexFert/" target="_blank" rel="noopener" aria-label="NexFert no LinkedIn">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path></svg>

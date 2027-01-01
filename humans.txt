@@ -1,15 +1,14 @@
 /* TEAM */
 Produto: NexFert
-Empresa: Inovamind
 Desenvolvido por: Inovamind, https://www.inovamind.dev
 Contact: contato@nexfert.com.br
 Site: https://nexfert.com.br
 From: Uberlândia, Minas Gerais, Brasil
-Last update: 2026-12-30
+Last update: 2026-12-31
 
 /* SITE */
 Title: NexFert · o frete do agro, sem telefone e sem planilha
-Description: NexFert é a logtech do agronegócio: cotação aberta entre transportadoras, rastreamento ao vivo e entrega confirmada por QR com as duas partes presentes. Em operação inicial, com as primeiras rotas e acesso por convite.
+Description: NexFert é a logtech do agronegócio: cotação aberta entre transportadoras, rastreamento ao vivo e entrega confirmada por QR com as duas partes presentes. Em operação inicial, com as primeiras rotas.
 Tagline: Inteligência logística para o agro.
 Status: Em operação inicial
 Language: Portuguese (Brazil)

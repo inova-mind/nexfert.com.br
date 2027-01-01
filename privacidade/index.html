@@ -25,12 +25,13 @@
 
 </head>
 <body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
 <header class="topo">
   <div class="faixa">
     <a class="marca" href="/" aria-label="NexFert, início">
-      <img class="marca-icone" src="/icon-192.png" alt="" width="192" height="192">
-      <img class="marca-nome" src="/marca/wordmark-nexfert.png" alt="NexFert" width="481" height="68">
+      <img class="marca-icone" src="/marca/icone-96.webp" alt="" width="96" height="96">
+      <img class="marca-nome" src="/marca/wordmark-nexfert.webp" alt="NexFert" width="481" height="68">
     </a>
     <nav class="nav" aria-label="Seções">
       <a href="/#como">Como funciona</a>
@@ -42,15 +43,25 @@
       <a class="link" href="https://painel.nexfert.com.br" rel="noopener">Entrar no painel</a>
       <a class="link" href="/cadastro/">Criar conta</a>
       <a class="btn btn-p" href="/contato/?origem=privacidade/topo">Falar com a equipe</a>
+      <details class="menu">
+        <summary>Menu</summary>
+        <nav aria-label="Menu">
+          <a href="/frete/">Fretes</a>
+          <a href="/cotacao/">Pedir cotação</a>
+          <a href="/cadastro/">Criar conta</a>
+          <a href="https://painel.nexfert.com.br" rel="noopener">Entrar no painel</a>
+          <a href="/suporte/">Suporte</a>
+        </nav>
+      </details>
     </div>
   </div>
 </header>
 
-<main class="doc">
+<main id="conteudo" class="doc">
   <div class="faixa">
 
     <h1>Política de Privacidade</h1>
-    <p class="doc-meta">Versão 1.0 · última atualização: 30 de dezembro de 2026 · Lei nº 13.709/2018 (LGPD)</p>
+    <p class="doc-meta">Versão 1.1 · última atualização: 31 de dezembro de 2026 · Lei nº 13.709/2018 (LGPD)</p>
 
     <nav class="doc-sumario" aria-label="Sumário">
       <h2>Sumário</h2>
@@ -112,99 +123,124 @@
 
     <section id="dados">
       <h2>3. Quais dados coletamos e por quê</h2>
-      <table class="doc-tabela">
+      <table class="doc-tabela empilha">
         <thead>
           <tr><th>Dado</th><th>Para quê</th><th>Base legal (LGPD)</th></tr>
         </thead>
         <tbody>
           <tr>
-            <td><b>Cadastro</b>: nome/razão social, e-mail, telefone(s), senha, CPF ou CNPJ, perfil de uso</td>
-            <td>Criar e manter a conta; identificar as partes do frete. Se você transporta, também usamos
+            <td data-rotulo="Dado"><b>Cadastro</b>: nome/razão social, e-mail, telefone(s), senha, CPF ou CNPJ, perfil de uso</td>
+            <td data-rotulo="Para quê">Criar e manter a conta; identificar as partes do frete. Se você transporta, também usamos
               o seu e-mail para avisar de carga nova. Dá para desligar em Configurações, em
               <b>Cargas novas no mural</b></td>
-            <td>Execução de contrato (art. 7º, V)</td>
+            <td data-rotulo="Base legal (LGPD)">Execução de contrato (art. 7º, V)</td>
           </tr>
           <tr>
-            <td><b>Código de convite</b>: quando você entra por indicação de outra empresa, o código que você informa</td>
-            <td>Aplicar o desconto da indicação e registrar quem indicou quem</td>
-            <td>Execução de contrato (art. 7º, V)</td>
+            <td data-rotulo="Dado"><b>Código de convite</b>: quando você entra por indicação de outra empresa, o código que você informa</td>
+            <td data-rotulo="Para quê">Aplicar o desconto da indicação e registrar quem indicou quem</td>
+            <td data-rotulo="Base legal (LGPD)">Execução de contrato (art. 7º, V)</td>
           </tr>
           <tr>
-            <td><b>Aparelho</b>: identificador do dispositivo, chave criptográfica gerada no aparelho, resultado da atestação de integridade (Play Integrity / App Attest), modelo e versão do sistema, e ajustes de segurança e de configuração do próprio aparelho</td>
-            <td>Vincular a conta ao aparelho e barrar app adulterado ou fraude</td>
-            <td>Legítimo interesse: segurança (art. 7º, IX)</td>
+            <td data-rotulo="Dado"><b>Aparelho</b>: identificador do dispositivo, chave criptográfica gerada no aparelho, resultado da atestação de integridade (Play Integrity / App Attest), modelo e versão do sistema, e ajustes de segurança e de configuração do próprio aparelho</td>
+            <td data-rotulo="Para quê">Vincular a conta ao aparelho e barrar app adulterado ou fraude</td>
+            <td data-rotulo="Base legal (LGPD)">Legítimo interesse: segurança (art. 7º, IX)</td>
           </tr>
           <tr>
-            <td><b>Cargas e fretes</b>: origem, destino, produto, peso, valores, propostas, prazos</td>
-            <td>Operar o marketplace e a execução do frete</td>
-            <td>Execução de contrato (art. 7º, V)</td>
+            <td data-rotulo="Dado"><b>Cargas e fretes</b>: origem, destino, produto, peso, valores, propostas, prazos</td>
+            <td data-rotulo="Para quê">Operar o marketplace e a execução do frete</td>
+            <td data-rotulo="Base legal (LGPD)">Execução de contrato (art. 7º, V)</td>
           </tr>
           <tr>
-            <td><b>Localização</b> do frete durante o transporte (inclusive em segundo plano)</td>
-            <td>Rastreamento ao vivo e prova de onde a entrega ocorreu</td>
-            <td>Execução de contrato (art. 7º, V), ver seção 4</td>
+            <td data-rotulo="Dado"><b>Localização</b> do frete durante o transporte (inclusive em segundo plano)</td>
+            <td data-rotulo="Para quê">Rastreamento ao vivo e prova de onde a entrega ocorreu</td>
+            <td data-rotulo="Base legal (LGPD)">Execução de contrato (art. 7º, V), ver seção 4</td>
           </tr>
           <tr>
-            <td><b>Carga da bateria</b> do celular durante o transporte (só o percentual, junto de
+            <td data-rotulo="Dado"><b>Carga da bateria</b> do celular durante o transporte (só o percentual, junto de
               cada ponto de localização)</td>
-            <td>Avisar o motorista antes de o celular desligar, e permitir que a transportadora
+            <td data-rotulo="Para quê">Avisar o motorista antes de o celular desligar, e permitir que a transportadora
               saiba se o rastreio parou porque a bateria acabou. Sem isso, um celular descarregado e
               um motorista em dificuldade têm exatamente a mesma aparência no painel</td>
-            <td>Execução de contrato (art. 7º, V) e proteção da vida e da segurança (art. 7º, VII)</td>
+            <td data-rotulo="Base legal (LGPD)">Execução de contrato (art. 7º, V) e proteção da vida e da segurança (art. 7º, VII)</td>
           </tr>
           <tr>
-            <td><b>Documentos do motorista</b>: número, categoria e validade da CNH; documento do
+            <td data-rotulo="Dado"><b>Documentos do motorista</b>: número, categoria e validade da CNH; documento do
               veículo (RENAVAM)</td>
-            <td>Cumprir a exigência legal de dirigir com habilitação válida e identificar o veículo
+            <td data-rotulo="Para quê">Cumprir a exigência legal de dirigir com habilitação válida e identificar o veículo
               que executa o frete</td>
-            <td>Obrigação legal (art. 7º, II) e execução de contrato (art. 7º, V)</td>
+            <td data-rotulo="Base legal (LGPD)">Obrigação legal (art. 7º, II) e execução de contrato (art. 7º, V)</td>
           </tr>
           <tr>
-            <td><b>Localização da chegada</b> ao local de carga ou descarga</td>
-            <td>Comprovar o início da espera que gera a diária (valor devido ao motorista)</td>
-            <td>Execução de contrato (art. 7º, V), ver seção 4</td>
+            <td data-rotulo="Dado"><b>Localização da chegada</b> ao local de carga ou descarga</td>
+            <td data-rotulo="Para quê">Comprovar o início da espera que gera a diária (valor devido ao motorista)</td>
+            <td data-rotulo="Base legal (LGPD)">Execução de contrato (art. 7º, V), ver seção 4</td>
           </tr>
           <tr>
-            <td><b>Endereço de entrega da notificação</b>: um identificador gerado no seu aparelho
+            <td data-rotulo="Dado"><b>Endereço de entrega da notificação</b>: um identificador gerado no seu aparelho
               para que possamos enviar avisos do aplicativo. Quem o gera depende do sistema: no
               Android é o <b>Google</b> (Firebase Cloud Messaging) e no iPhone é a <b>Apple</b>
               (Apple Push Notification service)</td>
-            <td>Avisar você de uma oferta de frete, de uma carga nova no mural, de uma proposta na sua
+            <td data-rotulo="Para quê">Avisar você de uma oferta de frete, de uma carga nova no mural, de uma proposta na sua
               carga, do aceite da sua proposta, do andamento e do cancelamento de um frete, da sua
               parte numa viagem dividida e de mensagem nova, e enviar comunicados da NexFert. O aviso não leva valores nem a identidade da outra parte:
               ele diz o que aconteceu e a rota, porque a notificação aparece na tela de bloqueio</td>
-            <td>Execução de contrato (art. 7º, V)</td>
+            <td data-rotulo="Base legal (LGPD)">Execução de contrato (art. 7º, V)</td>
           </tr>
           <tr>
-            <td><b>Mensagens</b> entre as partes do frete</td>
-            <td>Comunicação operacional da viagem</td>
-            <td>Execução de contrato (art. 7º, V)</td>
+            <td data-rotulo="Dado"><b>Mensagens</b> entre as partes do frete</td>
+            <td data-rotulo="Para quê">Comunicação operacional da viagem</td>
+            <td data-rotulo="Base legal (LGPD)">Execução de contrato (art. 7º, V)</td>
           </tr>
           <tr>
-            <td><b>Prova de entrega</b>: confirmação por QR; e, quando registrada, identificação, foto e assinatura de <b>quem recebeu</b></td>
-            <td>Comprovar a entrega</td>
-            <td>Execução de contrato e legítimo interesse, ver seção 6</td>
+            <td data-rotulo="Dado"><b>Prova de entrega</b>: confirmação por QR; e, quando registradas, identificação, foto e assinatura de <b>quem recebeu</b> e a posição do aparelho naquele momento</td>
+            <td data-rotulo="Para quê">Comprovar a entrega</td>
+            <td data-rotulo="Base legal (LGPD)">Execução de contrato e legítimo interesse, ver seção 6</td>
           </tr>
           <tr>
-            <td><b>Documentos fiscais</b>: CT-e, notas, comprovantes</td>
-            <td>Cumprir obrigações fiscais do transporte</td>
-            <td>Obrigação legal (art. 7º, II)</td>
+            <td data-rotulo="Dado"><b>Documentos fiscais</b>: CT-e, notas, comprovantes</td>
+            <td data-rotulo="Para quê">Cumprir obrigações fiscais do transporte</td>
+            <td data-rotulo="Base legal (LGPD)">Obrigação legal (art. 7º, II)</td>
           </tr>
           <tr>
-            <td><b>Telemetria de erro</b>: falha do aplicativo, modelo do aparelho, versão do app, trilha das últimas ações</td>
-            <td>Descobrir e corrigir defeitos</td>
-            <td>Legítimo interesse (art. 7º, IX)</td>
+            <td data-rotulo="Dado"><b>Telemetria de erro</b>: falha do aplicativo, modelo do aparelho, versão do app, trilha das últimas ações</td>
+            <td data-rotulo="Para quê">Descobrir e corrigir defeitos</td>
+            <td data-rotulo="Base legal (LGPD)">Legítimo interesse (art. 7º, IX)</td>
           </tr>
           <tr>
-            <td><b>Avaliações</b>: nota de 1 a 5 estrelas e comentário, dados no fim da viagem</td>
-            <td>Reputação das partes na plataforma</td>
-            <td>Execução de contrato (art. 7º, V) e legítimo interesse (art. 7º, IX)</td>
+            <td data-rotulo="Dado"><b>Avaliações</b>: nota de 1 a 5 estrelas e comentário, dados no fim da viagem</td>
+            <td data-rotulo="Para quê">Reputação das partes na plataforma</td>
+            <td data-rotulo="Base legal (LGPD)">Execução de contrato (art. 7º, V) e legítimo interesse (art. 7º, IX)</td>
           </tr>
           <tr>
-            <td><b>Formulário de contato do site</b>: nome, e-mail, telefone (se você informar),
+            <td data-rotulo="Dado"><b>Endereço de internet (IP)</b> da sua conexão no aplicativo, no painel e nos formulários</td>
+            <td data-rotulo="Para quê">Segurança, prevenção a fraude e conferência da posição informada</td>
+            <td data-rotulo="Base legal (LGPD)">Legítimo interesse (art. 7º, IX)</td>
+          </tr>
+          <tr>
+            <td data-rotulo="Dado"><b>Base e raio de atuação</b> do motorista autônomo que se declara disponível: a cidade informada e o ponto correspondente no mapa</td>
+            <td data-rotulo="Para quê">Mostrar o motorista às transportadoras da região dele, ver seção 7</td>
+            <td data-rotulo="Base legal (LGPD)">Execução de contrato (art. 7º, V)</td>
+          </tr>
+          <tr>
+            <td data-rotulo="Dado"><b>Documentos da empresa</b>: registros, contrato social, apólices e logomarca, com os dados de sócios que constarem neles</td>
+            <td data-rotulo="Para quê">Análise do cadastro e exigências do transporte</td>
+            <td data-rotulo="Base legal (LGPD)">Execução de contrato (art. 7º, V)</td>
+          </tr>
+          <tr>
+            <td data-rotulo="Dado"><b>Ocorrências e valores da viagem</b>: sinistro (boletim de ocorrência e fotos), comprovantes de despesa e parte de cada motorista num frete dividido</td>
+            <td data-rotulo="Para quê">Registrar o que aconteceu e o que cabe a cada parte</td>
+            <td data-rotulo="Base legal (LGPD)">Execução de contrato (art. 7º, V) e exercício de direitos (art. 7º, VI)</td>
+          </tr>
+          <tr>
+            <td data-rotulo="Dado"><b>Pedido de suporte pelo aplicativo</b>: e-mail, mensagem, modelo e versão do aparelho e registro da tentativa de entrada</td>
+            <td data-rotulo="Para quê">Atender você e descobrir por que a entrada falhou</td>
+            <td data-rotulo="Base legal (LGPD)">Execução de contrato (art. 7º, V)</td>
+          </tr>
+          <tr>
+            <td data-rotulo="Dado"><b>Formulário de contato do site</b>: nome, e-mail, telefone (se você informar),
               perfil (se você informar), assunto e a mensagem que você escrever</td>
-            <td>Responder o que você pediu, e provar que respondemos</td>
-            <td>Diligências preliminares a contrato (art. 7º, V); quando o pedido é sobre seus
+            <td data-rotulo="Para quê">Responder o que você pediu, e provar que respondemos</td>
+            <td data-rotulo="Base legal (LGPD)">Diligências preliminares a contrato (art. 7º, V); quando o pedido é sobre seus
               próprios dados, cumprimento de obrigação legal (art. 7º, II)</td>
           </tr>
         </tbody>
@@ -212,7 +248,13 @@
       <p>
         <b>Sobre a telemetria de erro:</b> antes de sair do aparelho, o conteúdo do relatório passa por
         um <b>filtro que remove dados pessoais</b>: token de sessão, CPF, e-mail, telefone e
-        coordenadas são substituídos por marcadores. O servidor <b>repete essa limpeza</b> ao receber. Não usamos telemetria para perfilar ninguém.
+        coordenadas são substituídos por marcadores. O servidor <b>repete essa limpeza</b> ao receber. O relatório fica ligado ao
+        <b>identificador do aparelho</b>, para sabermos se o defeito se repete, e não é usado para
+        perfilar ninguém.
+      </p>
+      <p>
+        <b>Sobre os avisos:</b> você escolhe quais receber em Configurações. Avisos de serviço e
+        urgentes, como o andamento da sua viagem e a segurança da conta, são sempre enviados.
       </p>
       <p>
         <b>Sobre as avaliações:</b> ao fim da viagem, as partes se avaliam de 1 a 5 estrelas, com
@@ -240,8 +282,9 @@
           rastreamento <b>volta sozinho</b> se o celular reiniciar ou o sistema encerrar o aplicativo,
           até a viagem ser finalizada. Por isso o Android pede a permissão de localização
           <b>"o tempo todo"</b>, e o aplicativo mostra uma tela explicando o motivo antes de pedi-la.
-          Fora de uma viagem ativa, nada é coletado, e uma notificação permanente avisa quando o
-          rastreamento está ligado.</li>
+          Fora de uma viagem ativa, nada é coletado. Enquanto o rastreamento está ligado, o celular
+          avisa: no Android, por uma notificação permanente; no iPhone, pelo indicador de localização
+          do sistema.</li>
         <li>A permissão de localização é pedida pelo sistema operacional e <b>pode ser revogada</b> a
           qualquer tempo nas configurações do celular, o que impedirá o rastreamento e, com ele,
           parte do fluxo de trabalho.</li>
@@ -286,11 +329,14 @@
       </p>
       <ul>
         <li>o registro é <b>o mínimo necessário</b> para comprovar a entrega, e a confirmação por
-          <b>QR de co-presença</b>, em que as duas partes estão no mesmo lugar, é o caminho preferido,
-          justamente por exigir menos dados;</li>
-        <li>esses dados são <b>cifrados em repouso com uma chave própria daquela pessoa</b>. Na prática:
-          quando o titular pede a eliminação, destruímos a chave e <b>o conteúdo se torna
-          irrecuperável</b>, inclusive a foto e a assinatura, sem depender de varrer backups;</li>
+          <b>QR de co-presença</b> não pede nome nem documento. Se quem recebe permitir, o navegador
+          informa a <b>posição naquele momento</b>, guardada com a confirmação;</li>
+        <li>o documento, a foto e a assinatura são <b>cifrados em repouso</b>. Quando o titular pede a
+          eliminação do documento, destruímos a chave que o decifra. A foto e a assinatura integram a
+          <b>prova de entrega</b> e seguem o prazo dela (seção 9). As cópias de segurança expiram no
+          prazo próprio;</li>
+        <li>o <b>embarcador</b> daquele frete vê a foto e a assinatura, que são a prova da entrega. O
+          nome de quem recebeu não é mostrado a ele;</li>
         <li>quem coleta esses dados no ato é o <b>motorista/transportadora</b>, e a plataforma
           <b>entrega a ele o aviso pronto</b>, exibido na tela antes do campo do documento, para que
           a informação seja sempre a mesma: <i>&ldquo;Preciso do seu CPF para registrar quem recebeu
@@ -323,6 +369,11 @@
           legal é a <b>execução de contrato</b> (art. 7º, V). O nome do motorista continua fora.
           Quando o motorista é autônomo, o veículo é dele, e por isso tratamos essa informação como
           dado pessoal dele, com o mesmo cuidado dos demais.</li>
+        <li><b>Postos e pontos de apoio parceiros.</b> Quando o motorista mostra o código dele no
+          balcão, o parceiro recebe o <b>nome</b> e a <b>placa</b>, e registra o serviço prestado. Sem o
+          código, o parceiro não recebe nada. Base legal: <b>execução de contrato</b> (art. 7º, V).</li>
+        <li><b>Envio de e-mail.</b> As mensagens da plataforma saem pelo <b>ZeptoMail (Zoho)</b>, que
+          recebe o endereço e o conteúdo da mensagem, como <b>operador</b>.</li>
         <li><b>Fornecedores de infraestrutura</b> que hospedam e protegem a plataforma, atuando como
           <b>operadores</b>, sob contrato e sem autorização para usar os dados para fins próprios.</li>
         <li><b>Plataformas dos aparelhos</b> (Google e Apple), para duas coisas: a <b>atestação de
@@ -333,10 +384,12 @@
           Notification service, da Apple</b>, sem intermediário. Como o aviso não leva valores nem a
           identidade da outra parte, o que trafega ali é "chegou uma proposta" e a rota. Em todos
           esses casos, Google e Apple atuam como <b>operadores</b>.</li>
-        <li><b>Mapas do Google.</b> Os endereços da carga (origem, destino e entregas) são enviados
-          para localizar os pontos e calcular a distância, <b>sem</b> o seu nome nem documento. Quando
-          você abre um mapa no painel, o seu navegador fala direto com o Google, que recebe o
-          endereço de internet (IP) da sua conexão.</li>
+        <li><b>Mapas.</b> Os endereços da carga (origem, destino e entregas) são enviados
+          ao <b>Google</b> para localizar os pontos e calcular a distância, <b>sem</b> o seu nome nem
+          documento. Quando você abre um mapa, o seu aparelho fala direto com quem o fornece, que recebe
+          o endereço de internet (IP) da sua conexão: o <b>Google</b>, no painel e no Android, e a
+          <b>Apple</b>, no iPhone. O mesmo vale para a imagem de um anúncio de parceiro, baixada de
+          onde ela está hospedada.</li>
         <li><b>Autoridades</b>, quando houver obrigação legal ou ordem judicial.</li>
       </ul>
     </section>
@@ -361,48 +414,48 @@
 
     <section id="retencao">
       <h2>9. Por quanto tempo guardamos</h2>
-      <table class="doc-tabela">
+      <table class="doc-tabela empilha">
         <thead>
           <tr><th>Dado</th><th>Prazo</th><th>Por quê</th></tr>
         </thead>
         <tbody>
           <tr>
-            <td>Conta e cadastro</td>
-            <td>Enquanto a conta existir. Depois, o que identifica as partes de um frete segue o prazo
+            <td data-rotulo="Dado">Conta e cadastro</td>
+            <td data-rotulo="Prazo">Enquanto a conta existir. Depois, o que identifica as partes de um frete segue o prazo
               da linha abaixo</td>
-            <td>Manter o serviço; obrigação legal e defesa de direitos (art. 7º, II e VI)</td>
+            <td data-rotulo="Por quê">Manter o serviço; obrigação legal e defesa de direitos (art. 7º, II e VI)</td>
           </tr>
           <tr>
-            <td>Fretes, propostas e prova de entrega</td>
-            <td>Pelo prazo legal de guarda dos documentos do transporte e de eventual disputa</td>
-            <td>Obrigação legal e defesa de direitos (art. 7º, II e VI)</td>
+            <td data-rotulo="Dado">Fretes, propostas e prova de entrega</td>
+            <td data-rotulo="Prazo">Pelo prazo legal de guarda dos documentos do transporte e de eventual disputa</td>
+            <td data-rotulo="Por quê">Obrigação legal e defesa de direitos (art. 7º, II e VI)</td>
           </tr>
           <tr>
-            <td>Pontos de localização</td>
-            <td>Prazo limitado ao necessário para o frete e sua comprovação; depois, tornados irrecuperáveis</td>
-            <td>Minimização (art. 6º, III)</td>
+            <td data-rotulo="Dado">Pontos de localização</td>
+            <td data-rotulo="Prazo">Prazo limitado ao necessário para o frete e sua comprovação; depois, tornados irrecuperáveis</td>
+            <td data-rotulo="Por quê">Minimização (art. 6º, III)</td>
           </tr>
           <tr>
-            <td>Carga da bateria</td>
-            <td>Guardada junto do ponto de localização a que se refere, e apagada com ele</td>
-            <td>Minimização (art. 6º, III)</td>
+            <td data-rotulo="Dado">Carga da bateria</td>
+            <td data-rotulo="Prazo">Guardada junto do ponto de localização a que se refere, e apagada com ele</td>
+            <td data-rotulo="Por quê">Minimização (art. 6º, III)</td>
           </tr>
           <tr>
-            <td>Dados do recebedor (documento, foto, assinatura)</td>
-            <td>Até o pedido de eliminação do titular ou o fim do prazo legal, o que ocorrer depois</td>
-            <td>Comprovação da entrega</td>
+            <td data-rotulo="Dado">Dados do recebedor (documento, foto, assinatura)</td>
+            <td data-rotulo="Prazo">Até o pedido de eliminação do titular ou o fim do prazo legal, o que ocorrer depois</td>
+            <td data-rotulo="Por quê">Comprovação da entrega</td>
           </tr>
           <tr>
-            <td>Telemetria de erro (já sem dados pessoais)</td>
-            <td>Enquanto o defeito for relevante</td>
-            <td>Corrigir a plataforma</td>
+            <td data-rotulo="Dado">Telemetria de erro (sem nome, documento, contato ou localização)</td>
+            <td data-rotulo="Prazo">Enquanto o defeito for relevante</td>
+            <td data-rotulo="Por quê">Corrigir a plataforma</td>
           </tr>
         </tbody>
       </table>
       <p>
         Registros são <b>marcados como excluídos</b> em vez de apagados fisicamente, para preservar a
-        trilha de auditoria de um frete, mas o <b>conteúdo pessoal</b> é destruído por criptografia
-        (a chave é eliminada), o que o torna irrecuperável na prática.
+        trilha de auditoria de um frete. Os dados pessoais que guardamos <b>cifrados</b> são destruídos
+        pela eliminação da chave, o que os torna irrecuperáveis na prática.
       </p>
     </section>
 
@@ -447,9 +500,12 @@
       <h2>12. Transferência internacional</h2>
       <p>
         Parte do tratamento acontece fora do Brasil. O tráfego do site e da plataforma passa pela
-        <b>Cloudflare</b> (CDN e proxy de borda), nos <b>EUA</b>. A atestação de integridade do
+        <b>Cloudflare</b> (CDN e proxy de borda), que opera uma <b>rede mundial</b>: os dados podem
+        transitar por qualquer país em que ela atua. A atestação de integridade do
         aplicativo é verificada pelas <b>plataformas dos aparelhos</b> (Google e Apple), também no
-        exterior, e recebe apenas o pedido de verificação, não os dados do seu frete. Nesses casos,
+        exterior, e recebe apenas o pedido de verificação, não os dados do seu frete. Também podem
+        ser tratados no exterior o envio de e-mails (<b>Zoho</b>), os mapas e a entrega das
+        notificações (<b>Google e Apple</b>), com os dados descritos na seção 7. Nesses casos,
         exigimos garantias compatíveis com a LGPD (arts. 33 a 36).
       </p>
     </section>
@@ -482,8 +538,8 @@
 
       <div class="rod-marca">
         <a class="marca" href="/" aria-label="NexFert, início">
-          <img class="marca-icone" src="/icon-192.png" alt="" width="192" height="192">
-          <img class="marca-nome" src="/marca/wordmark-nexfert.png" alt="NexFert" width="481" height="68">
+          <img loading="lazy" class="marca-icone" src="/marca/icone-96.webp" alt="" width="96" height="96">
+          <img loading="lazy" class="marca-nome" src="/marca/wordmark-nexfert.webp" alt="NexFert" width="481" height="68">
         </a>
         <p class="rod-slogan">Inteligência logística para o agro.</p>
         <ul class="rod-pilares">
@@ -500,7 +556,9 @@
         <ul>
           <li><a href="/#como">Como funciona</a></li>
           <li><a href="/#prova">Prova de entrega por QR</a></li>
-          <li><a href="/#capacidades">Rastreamento ao vivo</a></li>
+          <li><a href="/#rastreamento">Rastreamento ao vivo</a></li>
+          <li><a href="/frete/">Fretes por corredor</a></li>
+          <li><a href="/cotacao/">Pedir cotação</a></li>
         </ul>
       </nav>
 
@@ -541,10 +599,10 @@
         <h2>Baixe o aplicativo</h2>
         <div class="lojas">
           <a class="loja" href="https://play.google.com/store/apps/details?id=dev.inovamind.nexfert" rel="noopener">
-            <img class="loja-google" src="/marca/lojas/google-play-pt-br.png" alt="Disponível no Google Play" width="646" height="250">
+            <img loading="lazy" class="loja-google" src="/marca/lojas/google-play-pt-br.png" alt="Disponível no Google Play" width="646" height="250">
           </a>
           <a class="loja" href="https://apps.apple.com/br/app/nexfert/id6789763698" rel="noopener">
-            <img class="loja-apple" src="/marca/lojas/app-store-pt-br.svg" alt="Baixe na App Store" width="120" height="40">
+            <img loading="lazy" class="loja-apple" src="/marca/lojas/app-store-pt-br.svg" alt="Baixe na App Store" width="120" height="40">
           </a>
           <a class="loja loja-linkedin" href="https://www.linkedin.com/company/NexFert/" target="_blank" rel="noopener" aria-label="NexFert no LinkedIn">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path></svg>

@@ -25,12 +25,13 @@
 
 </head>
 <body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
 <header class="topo">
   <div class="faixa">
     <a class="marca" href="/" aria-label="NexFert, início">
-      <img class="marca-icone" src="/icon-192.png" alt="" width="192" height="192">
-      <img class="marca-nome" src="/marca/wordmark-nexfert.png" alt="NexFert" width="481" height="68">
+      <img class="marca-icone" src="/marca/icone-96.webp" alt="" width="96" height="96">
+      <img class="marca-nome" src="/marca/wordmark-nexfert.webp" alt="NexFert" width="481" height="68">
     </a>
     <nav class="nav" aria-label="Seções">
       <a href="/#como">Como funciona</a>
@@ -42,15 +43,25 @@
       <a class="link" href="https://painel.nexfert.com.br" rel="noopener">Entrar no painel</a>
       <a class="link" href="/cadastro/">Criar conta</a>
       <a class="btn btn-p" href="/contato/?origem=termos/topo">Falar com a equipe</a>
+      <details class="menu">
+        <summary>Menu</summary>
+        <nav aria-label="Menu">
+          <a href="/frete/">Fretes</a>
+          <a href="/cotacao/">Pedir cotação</a>
+          <a href="/cadastro/">Criar conta</a>
+          <a href="https://painel.nexfert.com.br" rel="noopener">Entrar no painel</a>
+          <a href="/suporte/">Suporte</a>
+        </nav>
+      </details>
     </div>
   </div>
 </header>
 
-<main class="doc">
+<main id="conteudo" class="doc">
   <div class="faixa">
 
     <h1>Termos de Uso</h1>
-    <p class="doc-meta">Versão 1.0 · última atualização: 30 de dezembro de 2026</p>
+    <p class="doc-meta">Versão 1.1 · última atualização: 31 de dezembro de 2026</p>
 
     <nav class="doc-sumario" aria-label="Sumário">
       <h2>Sumário</h2>
@@ -82,12 +93,12 @@
       <p>
         A NexFert <b>conecta</b> quem tem carga (<b>embarcador</b>) a quem tem caminhão
         (<b>transportadora</b> ou <b>motorista autônomo</b>), oferecendo cotação aberta,
-        acompanhamento do transporte e confirmação de entrega.
+        ofertas de frete, acompanhamento do transporte e confirmação de entrega.
       </p>
       <p>
         <b>A NexFert não é transportadora e não executa transporte.</b> Não somos parte do contrato
-        de frete: ele é firmado entre o embarcador e a transportadora (ou o motorista autônomo) que
-        tiver a proposta aceita. Também não somos agente de cargas, seguradora, instituição de
+        de frete: ele é firmado entre o embarcador e a transportadora que tiver a proposta aceita, e
+        entre ela e o motorista autônomo que contratar. Também não somos agente de cargas, seguradora, instituição de
         pagamento nem depositária das mercadorias.
       </p>
     </section>
@@ -106,7 +117,8 @@
       <h2>3. Conta, acesso e aparelho</h2>
       <p>
         Para usar a NexFert você precisa de uma conta, criada com dados <b>verdadeiros, completos e
-        atualizados</b>. Você é responsável por tudo o que acontecer na sua conta.
+        atualizados</b>. A plataforma é destinada a maiores de <b>18 anos</b>. Você é responsável por
+        tudo o que acontecer na sua conta.
       </p>
 
       <h3>3.1 Vínculo com o aparelho</h3>
@@ -120,7 +132,7 @@
 
       <h3>3.2 Verificação de identidade</h3>
       <p>
-        A conferência feita no cadastro é de <b>formato e de validade</b>: dígito verificador do CPF
+        A conferência dos documentos informados é de <b>formato e de validade</b>: dígito verificador do CPF
         e do CNPJ, e data de validade da CNH, de modo que uma CNH vencida é recusada. Essa
         conferência <b>não atesta a autenticidade nem a titularidade</b> dos documentos, que são de
         responsabilidade de quem os informa. Cabe às partes fazer as verificações que considerarem
@@ -130,25 +142,30 @@
 
     <section id="papeis">
       <h2>4. Papéis e responsabilidades</h2>
-      <table class="doc-tabela">
+      <table class="doc-tabela empilha">
         <thead>
           <tr><th>Papel</th><th>O que faz</th><th>Do que responde</th></tr>
         </thead>
         <tbody>
           <tr>
-            <td><b>Embarcador</b></td>
-            <td>Publica a carga, avalia propostas e aceita uma delas.</td>
-            <td>Veracidade dos dados da carga (peso, tipo, endereços, documentação fiscal) e pela legalidade do que é transportado.</td>
+            <td data-rotulo="Papel"><b>Embarcador</b></td>
+            <td data-rotulo="O que faz">Publica a carga, avalia propostas e aceita uma delas.</td>
+            <td data-rotulo="Do que responde">Veracidade dos dados da carga (peso, tipo, endereços, documentação fiscal) e pela legalidade do que é transportado.</td>
           </tr>
           <tr>
-            <td><b>Transportadora / motorista autônomo</b></td>
-            <td>Envia proposta, executa o transporte e confirma a entrega.</td>
-            <td>Habilitação, licenças, veículo, seguro obrigatório, cumprimento da legislação de trânsito e de transporte, e pela integridade da carga.</td>
+            <td data-rotulo="Papel"><b>Transportadora</b></td>
+            <td data-rotulo="O que faz">Envia proposta ao embarcador, oferta fretes a motoristas, executa o transporte e registra a entrega.</td>
+            <td data-rotulo="Do que responde">Habilitação, licenças, veículo, seguro obrigatório, cumprimento da legislação de trânsito e de transporte, e pela integridade da carga.</td>
           </tr>
           <tr>
-            <td><b>NexFert</b></td>
-            <td>Fornece a plataforma que conecta as partes e registra o que acontece.</td>
-            <td>Pelo funcionamento da plataforma, nos limites da seção 11.</td>
+            <td data-rotulo="Papel"><b>Motorista autônomo</b></td>
+            <td data-rotulo="O que faz">Recebe ofertas das transportadoras, responde com o seu valor, executa o transporte e registra a entrega.</td>
+            <td data-rotulo="Do que responde">Habilitação, licenças, veículo, seguro obrigatório, cumprimento da legislação de trânsito e de transporte, e pela integridade da carga.</td>
+          </tr>
+          <tr>
+            <td data-rotulo="Papel"><b>NexFert</b></td>
+            <td data-rotulo="O que faz">Fornece a plataforma que conecta as partes e registra o que acontece.</td>
+            <td data-rotulo="Do que responde">Pelo funcionamento da plataforma, nos limites da seção 11.</td>
           </tr>
         </tbody>
       </table>
@@ -158,14 +175,21 @@
       <h2>5. Publicação, proposta e aceite</h2>
       <ol class="lista">
         <li>O embarcador <b>publica a carga</b> com origem, destino, tipo de produto, peso e data de coleta.</li>
-        <li>Transportadoras e motoristas autônomos enviam <b>propostas</b> (valor e prazo).</li>
+        <li>Transportadoras enviam <b>propostas</b> ao embarcador (valor e prazo).</li>
         <li>O embarcador <b>aceita uma proposta</b>. Nesse momento nasce o <b>frete</b> na plataforma e,
           entre as partes, o contrato de transporte correspondente.</li>
+        <li>A transportadora executa com motorista próprio ou <b>oferta o frete</b> a motoristas
+          autônomos, que respondem com o seu valor.</li>
       </ol>
       <p>
-        O aceite é <b>definitivo dentro da plataforma</b>: aceita uma proposta, a carga sai de cotação e
-        as demais propostas são recusadas. O embarcador pode cancelar o <b>anúncio</b> enquanto ele não
-        tiver sido aceito.
+        O aceite <b>encerra a cotação</b>: a carga sai do anúncio e as demais propostas são recusadas.
+        Até lá, o embarcador pode cancelar o anúncio.
+      </p>
+      <p>
+        Depois do aceite, <b>qualquer das partes pode cancelar o frete</b> até a entrega, informando o
+        motivo, que fica registrado. Antes do início do transporte, o cancelamento não tem custo.
+        Depois, eventual custo é acertado <b>entre as partes</b>: a NexFert registra quem cancelou,
+        quando e por quê, e não calcula multa nem arbitra.
       </p>
       <p>
         A NexFert <b>não garante</b> que uma carga publicada receberá propostas, nem que uma proposta
@@ -184,14 +208,18 @@
         <a href="/privacidade/">Política de Privacidade</a>.
       </p>
 
-      <h3>6.2 Confirmação de entrega por QR (co-presença)</h3>
+      <h3>6.2 Prova de entrega e confirmação por QR</h3>
       <p>
-        A entrega é confirmada por um <b>QR de co-presença</b>: uma parte exibe o código e a outra o lê,
-        <b>no mesmo lugar e no mesmo momento</b>. O código tem validade curta e é de uso único.
+        A entrega é registrada no aplicativo com a <b>prova de entrega</b>: o comprovante e, quando
+        colhidos, a foto, a assinatura e a identificação de quem recebeu.
       </p>
       <p>
-        O registro resultante, quem confirmou, quando e onde, é a <b>evidência de entrega</b> gerada
-        pela plataforma. Ele <b>não substitui</b> o canhoto do CT-e/nota fiscal nem qualquer documento
+        As partes podem somar a confirmação por <b>QR de co-presença</b>: uma exibe o código e a outra o
+        lê, no ato. O código tem validade curta e é de uso único, e a localização das duas pontas é
+        registrada quando estiver disponível.
+      </p>
+      <p>
+        Esse conjunto é a <b>evidência de entrega</b> gerada pela plataforma. Ele <b>não substitui</b> o canhoto do CT-e/nota fiscal nem qualquer documento
         exigido por lei: é um registro adicional, e as partes seguem obrigadas à documentação legal do
         transporte.
       </p>
@@ -243,8 +271,10 @@
         avisamos antes.
       </p>
       <p>
-        Você pode encerrar sua conta a qualquer momento, escrevendo para
-        <a href="/contato/">contato@nexfert.com.br</a>. Registros necessários ao
+        Você pode encerrar sua conta a qualquer momento, em <b>Excluir minha conta</b>, no menu da
+        conta do aplicativo, ou escrevendo para <a href="/contato/">contato@nexfert.com.br</a>. O
+        apagamento dos dados está em <a href="/excluir-conta/">Excluir sua conta e seus dados</a>.
+        Registros necessários ao
         cumprimento de obrigações legais e à defesa em eventual disputa são mantidos pelos prazos
         previstos em lei, ver a <a href="/privacidade/">Política de Privacidade</a>.
       </p>
@@ -317,8 +347,8 @@
 
       <div class="rod-marca">
         <a class="marca" href="/" aria-label="NexFert, início">
-          <img class="marca-icone" src="/icon-192.png" alt="" width="192" height="192">
-          <img class="marca-nome" src="/marca/wordmark-nexfert.png" alt="NexFert" width="481" height="68">
+          <img loading="lazy" class="marca-icone" src="/marca/icone-96.webp" alt="" width="96" height="96">
+          <img loading="lazy" class="marca-nome" src="/marca/wordmark-nexfert.webp" alt="NexFert" width="481" height="68">
         </a>
         <p class="rod-slogan">Inteligência logística para o agro.</p>
         <ul class="rod-pilares">
@@ -335,7 +365,9 @@
         <ul>
           <li><a href="/#como">Como funciona</a></li>
           <li><a href="/#prova">Prova de entrega por QR</a></li>
-          <li><a href="/#capacidades">Rastreamento ao vivo</a></li>
+          <li><a href="/#rastreamento">Rastreamento ao vivo</a></li>
+          <li><a href="/frete/">Fretes por corredor</a></li>
+          <li><a href="/cotacao/">Pedir cotação</a></li>
         </ul>
       </nav>
 
@@ -376,10 +408,10 @@
         <h2>Baixe o aplicativo</h2>
         <div class="lojas">
           <a class="loja" href="https://play.google.com/store/apps/details?id=dev.inovamind.nexfert" rel="noopener">
-            <img class="loja-google" src="/marca/lojas/google-play-pt-br.png" alt="Disponível no Google Play" width="646" height="250">
+            <img loading="lazy" class="loja-google" src="/marca/lojas/google-play-pt-br.png" alt="Disponível no Google Play" width="646" height="250">
           </a>
           <a class="loja" href="https://apps.apple.com/br/app/nexfert/id6789763698" rel="noopener">
-            <img class="loja-apple" src="/marca/lojas/app-store-pt-br.svg" alt="Baixe na App Store" width="120" height="40">
+            <img loading="lazy" class="loja-apple" src="/marca/lojas/app-store-pt-br.svg" alt="Baixe na App Store" width="120" height="40">
           </a>
           <a class="loja loja-linkedin" href="https://www.linkedin.com/company/NexFert/" target="_blank" rel="noopener" aria-label="NexFert no LinkedIn">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path></svg>
